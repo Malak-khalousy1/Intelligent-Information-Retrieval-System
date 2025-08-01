@@ -1,6 +1,6 @@
 
 # 📚 Information Retrieval System - Hybrid Multi-Model Search Engine
-*A Capstone Project – Faculty of Informatics Engineering – Damascus University*
+* Faculty of Informatics Engineering – Damascus University*
 
 ## 🔍 Project Description
 
@@ -63,23 +63,17 @@ The system integrates:
 - Efficient vector-based search (FAISS)
 - Model evaluation and experimental analysis
 
-## 👩‍💻 Contributors
-- Malak Haydar Khalousy
-- [Other team members...]
 
 ## 📂 Datasets
 - [ANTIQUE Dataset](https://ciir.cs.umass.edu/downloads/Antique/)
 - [LOTTE Lifestyle](https://huggingface.co/datasets/lotte)
 
-## 🌐 Live Demo (Optional)
-> You may deploy this project on [Render / HuggingFace / Vercel] and link it here.
-
 ---
 
-## 🔁 العربية
+
 
 ## 🧠 مشروع نظام استرجاع معلومات متعدد النماذج
-*مشروع تخرج – كلية الهندسة المعلوماتية – جامعة دمشق*
+* كلية الهندسة المعلوماتية – جامعة دمشق*
 
 ### 📘 وصف المشروع
 
@@ -135,9 +129,6 @@ The system integrates:
 - تصميم واجهات تفاعلية مع خوادم REST
 - تحليل وتقييم أداء النماذج باستخدام مؤشرات معيارية
 
-### 👩‍💻 المشاركون
-- ملاك حيدر خلوصي
-- [بقية الزملاء حسب المشروع...]
 
 ### 📁 روابط قواعد البيانات
 - [ANTIQUE Dataset](https://ciir.cs.umass.edu/downloads/Antique/)
